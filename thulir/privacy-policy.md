@@ -23,6 +23,13 @@ and reminders, your name and your settings are kept in the app's private
 storage. Other apps cannot read them, and Android's cloud backup is turned off
 for Thulir.
 
+## Secret habits
+
+A habit you mark as secret is left out of the habit list, Progress, Stats and
+the home-screen widget, and its reminder does not show its name. It opens only
+with your phone's lock; on a phone with no lock set, anyone holding it can open
+them.
+
 ## Permissions
 
 - **Notifications** — only to show the reminders you set.
@@ -31,9 +38,16 @@ for Thulir.
 - **Run at startup** — only to set your reminders again after the phone
   restarts.
 - **Vibration** — for the reminder alert.
+- **Phone lock** — only to ask for your phone's own lock before opening your
+  secret habits, or backing them up. Your phone does the checking: Thulir never
+  sees your fingerprint, face, PIN, pattern or password.
 - **Internet** — none.
 
 ## Export, import and sharing
+
+A Thulir backup includes your secret habits, and asks for your phone's lock
+first if you have any; the file itself has no password, so keep it somewhere
+safe. An Excel file leaves them out.
 
 A backup or Excel file, which includes your notes, is saved or shared only where
 you choose. A streak picture is shared only when you send it, and shows your
