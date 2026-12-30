@@ -25,19 +25,39 @@ cannot read them.
 Blocking is off until you turn on "Focus app blocking" in Android's
 Accessibility settings. Focus uses this access for one thing: to notice which
 app comes to the front during a session, and bring you back to Focus if that
-app is not on your allowed list. If that app is in a floating window, Focus
-presses Back to close it. Focus explains this in the app and asks you to agree
-before it opens those settings.
+app is not on your allowed list. Focus explains this in the app and asks you to
+agree before it opens those settings.
+
+To keep you in the session, Focus also uses this access to:
+
+- press Back to close an app that is in a floating window;
+- close the notification panel when it is opened;
+- send you back from the home screen and recent apps;
+- cover the screen in black for about a second while it brings you back.
+
+What this means for your privacy:
 
 - Android tells Focus the name of the app that opened. Focus cannot read what
   is on the screen, what you type or what you tap.
 - The name is checked at that moment and then forgotten. Focus keeps no record
   of the apps you open.
 - Outside a session, Focus ignores it.
-- Phone calls, your keyboard and Android's own controls are never blocked.
+- When Focus closes the notification panel, it does not read your
+  notifications.
+- App blocking does not block phone calls or your keyboard.
 
 You can turn blocking off at any time in Accessibility settings. The timer
 works without it.
+
+## Lock to Focus
+
+With "Lock to Focus" on, Focus uses Android's own app pinning to keep itself on
+the screen during a session. Android shows its message about this, and you can
+say no. Your phone may lock when the pinning ends.
+
+So that calls can reach you, Focus checks whether the phone is ringing or in a
+call, and ends the pinning if it is. It does not see who is calling and keeps
+no record of calls. You can turn "Lock to Focus" off in Focus's settings.
 
 ## Your list of apps
 
