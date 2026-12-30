@@ -25,7 +25,9 @@ cannot read them.
 Blocking is off until you turn on "Focus app blocking" in Android's
 Accessibility settings. Focus uses this access for one thing: to notice which
 app comes to the front during a session, and bring you back to Focus if that
-app is not on your allowed list.
+app is not on your allowed list. If that app is in a floating window, Focus
+presses Back to close it. Focus explains this in the app and asks you to agree
+before it opens those settings.
 
 - Android tells Focus the name of the app that opened. Focus cannot read what
   is on the screen, what you type or what you tap.
