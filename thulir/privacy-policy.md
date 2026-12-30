@@ -6,7 +6,7 @@ description: "What Thulir keeps, where it keeps it, and why it cannot send anyth
 icon: /thulir/icon.png
 ---
 
-_Last updated 26 September 2026_
+_Last updated 30 December 2026_
 
 The same text is in the app, under Settings → Privacy policy.
 
@@ -18,9 +18,10 @@ cannot send anything anywhere.
 
 ## What stays on the phone
 
-Your habits, every day you logged them, their schedules and reminders, your
-name and your settings are kept in the app's private storage. Other apps cannot
-read them, and Android's cloud backup is turned off for Thulir.
+Your habits, every day you logged them, any notes you write, their schedules
+and reminders, your name and your settings are kept in the app's private
+storage. Other apps cannot read them, and Android's cloud backup is turned off
+for Thulir.
 
 ## Permissions
 
@@ -32,11 +33,20 @@ read them, and Android's cloud backup is turned off for Thulir.
 - **Vibration** — for the reminder alert.
 - **Internet** — none.
 
-## Export and import
+## Export, import and sharing
 
-A backup or Excel file is saved or shared only where you choose. Thulir reads
-only the file you pick to import. What happens to a file after it leaves the
-app is up to the place you send it to.
+A backup or Excel file, which includes your notes, is saved or shared only where
+you choose. A streak picture is shared only when you send it, and shows your
+name; that day's note goes on it only if you tick it. Thulir reads only the file
+you pick to import. What happens to a file after it leaves the app is up to the
+place you send it to.
+
+## Feedback
+
+"Send feedback" in Settings opens your own email app with a message addressed
+to the developer. The app and Android versions are filled in so a report says
+which build it is about. Nothing is sent unless you send it yourself — Thulir
+does not send anything.
 
 ## Moving to a new phone
 
