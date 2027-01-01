@@ -30,13 +30,17 @@ What it saves stays on your computer.
   along to another site. Sirius needs this to delete the data of hidden
   trackers. It is off when "Visited addresses" is off.
 - The result of your last internet speed test.
+- The picture you chose for the new tab page, as a smaller copy without hidden
+  details such as the place of a photo.
 
 Saved passwords, form details and the key for AI agents are encrypted by your
 operating system, for your user account. The rest is not encrypted by Sirius,
-so someone who can open your user account can read it. You can also set a PIN
-that is asked before saved passwords are shown or used.
+so someone who can open your user account can read it. You can also lock your
+saved passwords with Windows Hello, or with a PIN or password. Windows checks
+your face, finger or Windows PIN itself. Sirius never sees them, and only gets
+the answer.
 
-You choose what is remembered in Settings, under "What Sirius remembers".
+You choose what is remembered in Settings, under "What is saved".
 
 ## Private windows
 
@@ -70,6 +74,9 @@ which sites you visit.
 
 Read aloud uses the voices of your computer. The text of the page is not sent
 anywhere.
+
+To stop all of this at once, turn on "Block the internet" in Settings, under
+"Protection". Only servers on your own computer can be opened then.
 
 ## AI agents
 
