@@ -6,7 +6,7 @@ description: "What Sirius saves on your computer, what leaves it, and how to sto
 icon: /sirius/icon.png
 ---
 
-_Last updated 1 January 2027_
+_Last updated 2 January 2027_
 
 The same facts are in the browser, under Menu → Privacy policy.
 
@@ -24,8 +24,8 @@ What it saves stays on your computer.
 - Names, emails, phone numbers and addresses you saved for filling in forms.
 - Your settings, site permissions, workspaces, ad blocking choices and local
   names.
-- API requests you saved, with their headers and contents. They can hold secret
-  keys.
+- API requests you saved, with their names, folders, headers and contents. They
+  can hold secret keys.
 - Which sites you used in the last 45 days, and which ones only passed you
   along to another site. Sirius needs this to delete the data of hidden
   trackers. It is off when "Visited addresses" is off.
